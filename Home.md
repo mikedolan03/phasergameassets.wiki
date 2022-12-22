@@ -3,5 +3,7 @@ Welcome to the phasergameassets wiki!
 Just testing out how this works. 
 
 # TOC
+
 [[Interesting Things|Interesting Things]]
-[[More Stuff|Checkout More Stuff]]
+
+[[Checkout More Stuff|More Stuff]]
